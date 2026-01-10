@@ -8,8 +8,6 @@ if age < 21 or income < 15000:
 else:
     if credit_score >= 750:
         status = "Loan Approved"
-    elif credit_score >= 650:
-        status = "Loan Under Review"
     else:
         status = "Rejected (Low credit score)"
 
