@@ -1,7 +1,7 @@
-name = input("Enter applicant name: ")
-age = int(input("Enter age: "))
-income = int(input("Enter monthly income: "))
-credit_score = int(input("Enter credit score: "))
+name = "Nagaraj"
+age = 25
+income = 30000
+credit_score = 720
 
 if age < 21 or income < 15000:
     status = "Rejected (Age or Income criteria not met)"
@@ -11,7 +11,10 @@ else:
     elif credit_score >= 650:
         status = "Loan Under Review"
     else:
-        status = "Loan Rejected"
+        status = "Rejected (Low credit score)"
 
-print("\nApplicant Name :", name)
-print("Loan Status    :", status)
+print("Applicant Name:", name)
+print("Age:", age)
+print("Income:", income)
+print("Credit Score:", credit_score)
+print("Loan Status:", status)
